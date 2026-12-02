@@ -1,24 +1,24 @@
 {
-  "build": 41,
+  "build": 42,
   "version": "1.0.0",
   "min_build": 0,
-  "notes": "fix(app): pin CI Flutter to 3.47.7 and require Dart 3.12",
-  "published_at": "2026-11-28T07:17:16Z",
+  "notes": "docs(app): point README to tredyzone/app repo",
+  "published_at": "2026-12-02T13:45:37Z",
   "files": {
     "arm64-v8a": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-41/restrogram-android-arm64-v8a.apk",
-      "sha256": "a897f18ee659333b6935103d12ceebcde1524b1c83d8e90ba933bc3ceefcbb1d",
-      "size": 29132982
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-42/tredyzone-android-arm64-v8a.apk",
+      "sha256": "1758850dc87eb56eb8c60bc5d85f7718fa0c2f741ae9f88fee7cd02ecab50a2f",
+      "size": 29011525
     },
     "armeabi-v7a": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-41/restrogram-android-armeabi-v7a.apk",
-      "sha256": "fd067724a4352ff8eb4310f2eff6790708e3053407b86573bd0bc2190106cf84",
-      "size": 26640386
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-42/tredyzone-android-armeabi-v7a.apk",
+      "sha256": "3bdff30bd902c6888d4e8a8a3bdaf1ce3587dd3bcc943316340587f356ce331b",
+      "size": 26518929
     },
     "x86_64": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-41/restrogram-android-x86_64.apk",
-      "sha256": "1ac57939d4ab53f75c6852511117b362371489b188ecb363b6a4d928b1da2c20",
-      "size": 30633860
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-42/tredyzone-android-x86_64.apk",
+      "sha256": "9b0977e6581fc83b71b5eaba603e612a4a25529805d9f84c4fffb3e51c1440a4",
+      "size": 30512403
     }
   }
 }
