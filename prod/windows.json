@@ -1,14 +1,14 @@
 {
-  "build": 41,
+  "build": 42,
   "version": "1.0.0",
   "min_build": 0,
-  "notes": "docs(app): point README to tredyzone/app repo",
-  "published_at": "2026-12-02T13:40:40Z",
+  "notes": "fix(app): keep selected waiter tab readable on hover",
+  "published_at": "2026-12-03T09:33:30Z",
   "files": {
     "x64": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-windows-41/tredyzone-windows-x64.zip",
-      "sha256": "7b6a9294c0bf77f433360ce83da97f55f0462c32a05f48de60e4c2a0271d495d",
-      "size": 17426771
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-windows-42/tredyzone-windows-x64.zip",
+      "sha256": "1355069c640ab82422a611028a2705e153977e6f136cdfd8faf95cc47802cdac",
+      "size": 17427069
     }
   }
 }
