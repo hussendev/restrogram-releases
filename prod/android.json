@@ -1,23 +1,23 @@
 {
-  "build": 44,
+  "build": 45,
   "version": "1.0.0",
   "min_build": 0,
-  "notes": "feat(app): redesign the update card for every state",
-  "published_at": "2026-12-03T10:08:27Z",
+  "notes": "feat(app): open the menu straight away for a free table on phones",
+  "published_at": "2026-12-03T11:15:13Z",
   "files": {
     "arm64-v8a": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-44/tredyzone-android-arm64-v8a.apk",
-      "sha256": "4032a5f4616905a749b8b1a559242625e5c4781b9d82073589d559aa7cf7226b",
-      "size": 29011929
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-45/tredyzone-android-arm64-v8a.apk",
+      "sha256": "7242ce571f16d3fcf2a227b9253c7fae59655ad891e6bebdf05523ef414dbd02",
+      "size": 29011925
     },
     "armeabi-v7a": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-44/tredyzone-android-armeabi-v7a.apk",
-      "sha256": "3fa216c09f5e66737ac5e60445c64be1cb5b587a113f482273a559108c1565fb",
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-45/tredyzone-android-armeabi-v7a.apk",
+      "sha256": "7edb9a0857e9fde955bbd11a1306b1c4480fafe465bbd7077dd941ad9c478f87",
       "size": 26519329
     },
     "x86_64": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-44/tredyzone-android-x86_64.apk",
-      "sha256": "43221d9e45538e82d7ae7eb78b0995b050beecdeecca438644e8715b50e6e31e",
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-android-45/tredyzone-android-x86_64.apk",
+      "sha256": "ec4fee4802662a2f0c2d44989a272874beaf93d4085a285c73ea989f312e2a65",
       "size": 30512803
     }
   }
