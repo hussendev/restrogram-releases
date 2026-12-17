@@ -1,14 +1,14 @@
 {
-  "build": 46,
+  "build": 47,
   "version": "1.0.0",
   "min_build": 0,
-  "notes": "chore(app): keep CI build artifacts 3 days and never fail on upload",
-  "published_at": "2026-12-12T11:10:57Z",
+  "notes": "chore(app): write the brand as TredyZone",
+  "published_at": "2026-12-17T13:43:54Z",
   "files": {
     "x64": {
-      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-windows-46/tredyzone-windows-x64.zip",
-      "sha256": "aa284f4bf17e8688158e6c9ca128efc43856896240b0fecb27409068091ea082",
-      "size": 17433616
+      "url": "https://github.com/hussendev/restrogram-releases/releases/download/prod-windows-47/tredyzone-windows-x64.zip",
+      "sha256": "0fba3fd1af2083bd4f7deb288ff21dd7f95f8f5b0d2781b2ed994992250bda5c",
+      "size": 17434222
     }
   }
 }
